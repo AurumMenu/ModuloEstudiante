@@ -1,0 +1,5 @@
+{
+  "name": "Student Profile Hub with Supabase & Gemini",
+  "description": "A web application for students to view and update their profile, see their enrolled courses, and leverage Gemini AI to generate professional bios. All data is persisted using a Supabase backend.",
+  "requestFramePermissions": []
+}
